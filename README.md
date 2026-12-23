@@ -14,7 +14,7 @@ I build Android apps and the tools around them: apps for tablets and TVs, the Wi
 
 ## Featured
 
-<a href="https://github.com/Daniilique/Splitframe"><img src="https://raw.githubusercontent.com/Daniilique/Splitframe/main/docs/images/social-preview.png" alt="Splitframe: turn an Android tablet into a second monitor for a Windows PC" width="100%"></a>
+<a href="https://github.com/Daniilique/Splitframe"><img src="https://raw.githubusercontent.com/Daniilique/Splitframe/main/docs/images/social-preview.png?v=2" alt="Splitframe: turn an Android tablet into a second monitor for a Windows PC" width="100%"></a>
 
 <a href="https://github.com/Daniilique/Splitframe"><img src="images/splitframe-screens.png" alt="Splitframe: the tablet app's settings (orientation, frame rate, video quality) and the PC's status page (QR code, the connected tablet, activity log)" width="100%"></a>
 
