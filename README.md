@@ -29,6 +29,7 @@ I build Android apps and the tools around them: apps for tablets and TVs, the Wi
 Turns an Android tablet into a second monitor for a Windows PC, over USB or Wi-Fi. Hardware H.264 streaming, touch as a mouse, a Windows Ink pen with pressure and tilt, keyboard and sound. A one-file Windows setup, a tray app, and CI that installs and tests it on Windows.
 
 <br clear="left">
+<br>
 
 <a href="https://github.com/Daniilique/RE-watch"><img src="images/projects/re-watch.png" alt="RE:watch's home screen on a TV: continue watching and ongoing series" width="320" align="left"></a>
 
@@ -37,6 +38,7 @@ Turns an Android tablet into a second monitor for a Windows PC, over USB or Wi-F
 An Android TV app for watching anime from the couch: built for a D-pad remote and fast on low-end TV boxes.
 
 <br clear="left">
+<br>
 
 <a href="https://github.com/Daniilique/cinemap"><img src="images/projects/cinemap.png" alt="cinemap: a world map with the countries that have a film filled in red" width="320" align="left"></a>
 
@@ -45,6 +47,7 @@ An Android TV app for watching anime from the couch: built for a D-pad remote an
 A film for every country in the world: an interactive map of your own world cinema, with instant offline search over ~250,000 films.
 
 <br clear="left">
+<br>
 
 <a href="https://github.com/Daniilique/androp"><img src="images/projects/androp.png" alt="Androp on a TV: the pairing QR code and the received files" width="320" align="left"></a>
 
@@ -53,6 +56,7 @@ A film for every country in the world: an interactive map of your own world cine
 Send files from an Android phone to a Google TV over Wi-Fi: scan a QR code once, then *Share → Send to TV* from any app.
 
 <br clear="left">
+<br>
 
 <a href="https://github.com/Daniilique/payments-api-tests"><img src="images/projects/payments-api-tests.png" alt="The Playwright report: 43 tests passed" width="320" align="left"></a>
 
