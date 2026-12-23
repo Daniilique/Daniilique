@@ -12,13 +12,19 @@ I build Android apps and the tools around them: apps for tablets and TVs, the Wi
   <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
 </p>
 
-## Featured: Splitframe
+## Featured
 
 <a href="https://github.com/Daniilique/Splitframe"><img src="https://raw.githubusercontent.com/Daniilique/Splitframe/main/docs/images/social-preview.png" alt="Splitframe: turn an Android tablet into a second monitor for a Windows PC" width="100%"></a>
 
 <a href="https://github.com/Daniilique/Splitframe"><img src="images/splitframe-screens.png" alt="Splitframe: the tablet app's settings (orientation, frame rate, video quality) and the PC's status page (QR code, the connected tablet, activity log)" width="100%"></a>
 
-<sub>Left: the tablet app's settings. Right: the PC's status page. More in the <a href="https://github.com/Daniilique/Splitframe#readme">README</a>.</sub>
+<sub><b><a href="https://github.com/Daniilique/Splitframe">Splitframe</a></b>, an Android tablet as a second monitor for Windows. Left: the tablet app's settings. Right: the PC's status page.</sub>
+
+<br>
+
+<a href="https://daniilique.github.io/cinemap/"><img src="https://raw.githubusercontent.com/Daniilique/cinemap/main/og-image.png" alt="cinemap: a world map with the countries that have a film filled in red, 30 of 176" width="100%"></a>
+
+<sub><b><a href="https://github.com/Daniilique/cinemap">cinemap</a></b>, a film for every country: your own map of world cinema. Try the <a href="https://daniilique.github.io/cinemap/">live site</a>.</sub>
 
 ## Projects
 
