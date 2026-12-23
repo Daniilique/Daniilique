@@ -22,7 +22,7 @@ I build Android apps and the tools around them: apps for tablets and TVs, the Wi
 
 <br>
 
-<a href="https://daniilique.github.io/cinemap/"><img src="https://raw.githubusercontent.com/Daniilique/cinemap/main/og-image.png" alt="cinemap: a world map with the countries that have a film filled in red, 30 of 176" width="100%"></a>
+<a href="https://daniilique.github.io/cinemap/"><img src="images/cinemap-featured.png" alt="cinemap: a world map with the countries that have a film filled in red, 30 of 176" width="100%"></a>
 
 <sub><b><a href="https://github.com/Daniilique/cinemap">cinemap</a></b>, a film for every country: your own map of world cinema. Try the <a href="https://daniilique.github.io/cinemap/">live site</a>.</sub>
 
