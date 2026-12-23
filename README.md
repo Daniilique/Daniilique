@@ -16,10 +16,7 @@ I build Android apps and the tools around them: apps for tablets and TVs, the Wi
 
 <a href="https://github.com/Daniilique/Splitframe"><img src="https://raw.githubusercontent.com/Daniilique/Splitframe/main/docs/images/social-preview.png" alt="Splitframe: turn an Android tablet into a second monitor for a Windows PC" width="100%"></a>
 
-<p>
-  <img src="https://raw.githubusercontent.com/Daniilique/Splitframe/main/docs/images/app-settings.png" alt="The Splitframe app's settings on a tablet: orientation, frame rate and video quality" height="260">
-  <img src="https://raw.githubusercontent.com/Daniilique/Splitframe/main/docs/images/status-page.png" alt="Splitframe's status page on the PC: QR code, the connected tablet and the activity log" height="260">
-</p>
+<a href="https://github.com/Daniilique/Splitframe"><img src="images/splitframe-screens.png" alt="Splitframe: the tablet app's settings (orientation, frame rate, video quality) and the PC's status page (QR code, the connected tablet, activity log)" width="100%"></a>
 
 <sub>Left: the tablet app's settings. Right: the PC's status page. More in the <a href="https://github.com/Daniilique/Splitframe#readme">README</a>.</sub>
 
