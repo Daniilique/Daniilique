@@ -16,7 +16,7 @@ I build Android apps and the tools around them: apps for tablets and TVs, the Wi
 
 | | |
 |---|---|
-| **[UltraDisplay](https://github.com/Daniilique/UltraDisplay)**<br>Kotlin · Python · Win32 · FFmpeg | Turns an Android tablet into a second monitor for a Windows PC, over USB or Wi-Fi. Hardware H.264 streaming, touch as a mouse, a Windows Ink pen with pressure and tilt, keyboard and sound. A one-file Windows setup, a tray app, and CI that installs and tests it on Windows. |
+| **[Splitframe](https://github.com/Daniilique/Splitframe)**<br>Kotlin · Python · Win32 · FFmpeg | Turns an Android tablet into a second monitor for a Windows PC, over USB or Wi-Fi. Hardware H.264 streaming, touch as a mouse, a Windows Ink pen with pressure and tilt, keyboard and sound. A one-file Windows setup, a tray app, and CI that installs and tests it on Windows. |
 | **[RE:watch](https://github.com/Daniilique/RE-watch)**<br>Kotlin · Compose for TV · Media3 · Room | An Android TV app for watching anime from the couch: built for a D-pad remote and fast on low-end TV boxes. |
 | **[cinemap](https://github.com/Daniilique/cinemap)**<br>Web app · interactive map · [live site](https://daniilique.github.io/cinemap/) | A film for every country in the world: an interactive map of your own world cinema, with instant offline search over ~250,000 films. |
 | **[androp](https://github.com/Daniilique/androp)**<br>Kotlin · Android TV · mDNS | Send files from an Android phone to a Google TV over Wi-Fi: scan a QR code once, then *Share → Send to TV* from any app. |
