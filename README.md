@@ -17,11 +17,11 @@ I build Android apps and the tools around them: apps for tablets and TVs, the Wi
 <a href="https://github.com/Daniilique/Splitframe"><img src="https://raw.githubusercontent.com/Daniilique/Splitframe/main/docs/images/social-preview.png" alt="Splitframe: turn an Android tablet into a second monitor for a Windows PC" width="100%"></a>
 
 <p>
-  <img src="https://raw.githubusercontent.com/Daniilique/Splitframe/main/docs/images/app-connect.png" alt="The Splitframe app on a tablet: connect over USB or Wi-Fi" height="260">
+  <img src="https://raw.githubusercontent.com/Daniilique/Splitframe/main/docs/images/app-settings.png" alt="The Splitframe app's settings on a tablet: orientation, frame rate and video quality" height="260">
   <img src="https://raw.githubusercontent.com/Daniilique/Splitframe/main/docs/images/status-page.png" alt="Splitframe's status page on the PC: QR code, the connected tablet and the activity log" height="260">
 </p>
 
-<sub>Left: the tablet app. Right: the PC's status page. More in the <a href="https://github.com/Daniilique/Splitframe#readme">README</a>.</sub>
+<sub>Left: the tablet app's settings. Right: the PC's status page. More in the <a href="https://github.com/Daniilique/Splitframe#readme">README</a>.</sub>
 
 ## Projects
 
