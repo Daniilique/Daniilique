@@ -14,7 +14,7 @@ I build Android apps and the tools around them: apps for tablets and TVs, the Wi
 
 ## Featured
 
-<a href="https://github.com/Daniilique/Splitframe"><img src="https://raw.githubusercontent.com/Daniilique/Splitframe/main/docs/images/social-preview.png?v=3" alt="Splitframe: turn an Android tablet into a second monitor for a Windows PC" width="100%"></a>
+<a href="https://github.com/Daniilique/Splitframe"><img src="https://raw.githubusercontent.com/Daniilique/Splitframe/main/docs/images/social-preview.png?v=4" alt="Splitframe: turn an Android tablet into a second monitor for a Windows PC" width="100%"></a>
 
 <a href="https://github.com/Daniilique/Splitframe"><img src="images/splitframe-screens.png" alt="Splitframe: the tablet app's settings (orientation, frame rate, video quality, pen, sound) and the PC's status page (QR code, the connected tablet, how to connect)" width="100%"></a>
 
@@ -28,7 +28,7 @@ I build Android apps and the tools around them: apps for tablets and TVs, the Wi
 
 ## Projects
 
-<a href="https://github.com/Daniilique/Splitframe"><img src="images/projects/splitframe.png" alt="Splitframe's connect screen in the light theme" width="320" align="left"></a>
+<a href="https://github.com/Daniilique/Splitframe"><img src="images/projects/splitframe.png" alt="Splitframe's connect screen in the light theme, in two columns" width="320" align="left"></a>
 
 **[Splitframe](https://github.com/Daniilique/Splitframe)**<br><sub>Kotlin · Python · Win32 · FFmpeg</sub>
 
